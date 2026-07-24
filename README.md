@@ -151,8 +151,8 @@ git --version
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd Store-Rating-App
+git clone https://github.com/Shifan2077/store-rating-app.git
+cd store-rating-app
 ```
 
 ---
